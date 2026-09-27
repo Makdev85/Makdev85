@@ -35,7 +35,7 @@ I'm **Mohammed Mustafa Ali Khan**, a Computer Science Engineering graduate passi
 
 ### ☁️ Cloud & Infrastructure
 
-<img src="https://skillicons.dev/icons?i=aws,terraform,ansible" />
+<img src="https://skillicons.dev/icons?i=aws,terraform" />
 
 ### 🐳 Containers & DevOps
 
