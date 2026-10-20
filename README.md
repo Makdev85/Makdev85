@@ -104,7 +104,7 @@ Provisioned AWS infrastructure using **Terraform & CloudFormation**, including *
 
 <div align="center">
 
-`AWS` • `Kubernetes` • `Docker` • `Terraform` • `Ansible` • `CI/CD` • `Python Automation` • `Linux`
+`AWS` • `Kubernetes` • `Docker` • `Terraform` • `CI/CD` • `Python Automation` • `Linux`
 
 </div>
 
