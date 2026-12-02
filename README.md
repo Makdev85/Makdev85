@@ -1,5 +1,4 @@
 <div align="center">
-
 <img src="https://capsule-render.vercel.app/api?type=venom&height=300&text=MOHAMMED%20MUSTAFA%20ALI%20KHAN&fontSize=44&fontColor=ffffff&color=0:000000,40:1a0505,100:b91c1c&stroke=FF3B3B&strokeWidth=1&fontAlignY=42&desc=A%20CLOUD%20%26%20DEVOPS%20ORIGINAL&descSize=18&descAlignY=62&animation=fadeIn" width="100%"/>
 
 <a href="https://git.io/typing-svg">
