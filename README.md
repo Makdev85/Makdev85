@@ -1,8 +1,9 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=venom&height=300&text=MOHAMMED%20MUSTAFA%20ALI%20KHAN&fontSize=44&fontColor=ffffff&color=0:000000,40:1a0505,100:b91c1c&stroke=FF3B3B&strokeWidth=1&fontAlignY=42&desc=A%20CLOUD%20%26%20DEVOPS%20ORIGINAL&descSize=18&descAlignY=62&animation=fadeIn" width="100%"/>
+
+<img src="https://capsule-render.vercel.app/api?type=venom&height=300&text=MOHAMMED%20MUSTAFA%20ALI%20KHAN&fontSize=44&fontColor=ffffff&color=0:000000,40:1a1405,100:b8860b&stroke=F5C542&strokeWidth=1&fontAlignY=42&desc=A%20CLOUD%20%26%20DEVOPS%20ORIGINAL&descSize=18&descAlignY=62&animation=fadeIn" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=FF3B3B&center=true&vCenter=true&width=760&height=50&lines=%F0%9F%8E%AC+NOW+SHOWING%3A+Cloud+%26+DevOps+Engineering;%E2%98%81%EF%B8%8F+Shot+on+location%3A+AWS;%F0%9F%90%B3+Containers+%7C+%E2%98%B8%EF%B8%8F+Kubernetes+%7C+%F0%9F%8F%97%EF%B8%8F+Terraform;%E2%9A%99%EF%B8%8F+Automation+powered+by+Python+%26+Bash;Learn.+Build.+Automate.+Repeat." alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=F5C542&center=true&vCenter=true&width=760&height=50&lines=%F0%9F%8E%AC+NOW+SHOWING%3A+Cloud+%26+DevOps+Engineering;%E2%98%81%EF%B8%8F+Shot+on+location%3A+AWS;%F0%9F%90%B3+Containers+%7C+%E2%98%B8%EF%B8%8F+Kubernetes+%7C+%F0%9F%8F%97%EF%B8%8F+Terraform;%E2%9A%99%EF%B8%8F+Automation+powered+by+Python+%26+Bash;Learn.+Build.+Automate.+Repeat." alt="Typing SVG"/>
 </a>
 
 <br>
@@ -11,14 +12,14 @@
 
 <br>
 
-![Cloud](https://img.shields.io/badge/GENRE-CLOUD-1a0505?style=for-the-badge&logo=amazonaws&logoColor=FF3B3B&labelColor=000000)
-![DevOps](https://img.shields.io/badge/GENRE-DEVOPS-1a0505?style=for-the-badge&logo=githubactions&logoColor=FF3B3B&labelColor=000000)
-![Containers](https://img.shields.io/badge/GENRE-CONTAINERS-1a0505?style=for-the-badge&logo=docker&logoColor=FF3B3B&labelColor=000000)
-![Automation](https://img.shields.io/badge/GENRE-AUTOMATION-1a0505?style=for-the-badge&logo=python&logoColor=FF3B3B&labelColor=000000)
+![Cloud](https://img.shields.io/badge/GENRE-CLOUD-1a1405?style=for-the-badge&logo=amazonaws&logoColor=F5C542&labelColor=000000)
+![DevOps](https://img.shields.io/badge/GENRE-DEVOPS-1a1405?style=for-the-badge&logo=githubactions&logoColor=F5C542&labelColor=000000)
+![Containers](https://img.shields.io/badge/GENRE-CONTAINERS-1a1405?style=for-the-badge&logo=docker&logoColor=F5C542&labelColor=000000)
+![Automation](https://img.shields.io/badge/GENRE-AUTOMATION-1a1405?style=for-the-badge&logo=python&logoColor=F5C542&labelColor=000000)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:000000,50:FF3B3B,100:000000" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:000000,50:F5C542,100:000000" width="100%"/>
 
 <div align="center">
 
@@ -42,7 +43,7 @@ terrain:     [Linux, Git, GitHub, Nginx]
 mission:     Continuously level up Cloud & DevOps engineering skills
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:000000,50:FF3B3B,100:000000" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:000000,50:F5C542,100:000000" width="100%"/>
 
 <div align="center">
 
@@ -64,7 +65,7 @@ mission:     Continuously level up Cloud & DevOps engineering skills
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:000000,50:FF3B3B,100:000000" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:000000,50:F5C542,100:000000" width="100%"/>
 
 <div align="center">
 
@@ -133,7 +134,7 @@ Entire AWS worlds built from a few lines of code: networks, compute, load balanc
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:000000,50:FF3B3B,100:000000" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:000000,50:F5C542,100:000000" width="100%"/>
 
 <div align="center">
 
@@ -143,20 +144,20 @@ Entire AWS worlds built from a few lines of code: networks, compute, load balanc
 
 <br>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Makdev85&theme=radical&hide_border=true&background=00000000" alt="GitHub Streak"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Makdev85&theme=gruvbox&hide_border=true&background=00000000" alt="GitHub Streak"/>
 
 <br><br>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Makdev85&theme=radical" width="95%" alt="GitHub Profile Summary"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Makdev85&theme=gruvbox" width="95%" alt="GitHub Profile Summary"/>
 
 <br><br>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Makdev85&theme=radical" height="165" alt="Top Languages"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Makdev85&theme=radical" height="165" alt="GitHub Stats"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Makdev85&theme=gruvbox" height="165" alt="Top Languages"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Makdev85&theme=gruvbox" height="165" alt="GitHub Stats"/>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:000000,50:FF3B3B,100:000000" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:000000,50:F5C542,100:000000" width="100%"/>
 
 <div align="center">
 
@@ -170,7 +171,7 @@ Entire AWS worlds built from a few lines of code: networks, compute, load balanc
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:000000,50:FF3B3B,100:000000" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:000000,50:F5C542,100:000000" width="100%"/>
 
 <div align="center">
 
@@ -191,6 +192,6 @@ Entire AWS worlds built from a few lines of code: networks, compute, load balanc
 
 <sub>**THE END?** Not even close. Stay tuned for the next commit.</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:b91c1c,50:1a0505,100:000000&height=140&section=footer&text=ROLL%20CREDITS&fontSize=22&fontColor=FF3B3B&fontAlignY=68" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:b8860b,50:1a1405,100:000000&height=140&section=footer&text=ROLL%20CREDITS&fontSize=22&fontColor=F5C542&fontAlignY=68" width="100%"/>
 
 </div>
